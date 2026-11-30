@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": {
     "gpt-4o": {
@@ -772,7 +772,8 @@
     },
     "gemini-2.0-flash": {
       "input": 0.15,
-      "output": 0.6
+      "output": 0.6,
+      "cachedInput": 0.0375
     },
     "gemini-2.0-flash-001": {
       "input": 0.1,
@@ -782,7 +783,8 @@
     },
     "gemini-2.0-flash-lite": {
       "input": 0.075,
-      "output": 0.3
+      "output": 0.3,
+      "cachedInput": 0.01875
     },
     "gemini-2.0-flash-lite-001": {
       "input": 0.075,
