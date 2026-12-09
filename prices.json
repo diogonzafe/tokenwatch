@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": {
     "gpt-4o": {
@@ -580,10 +580,10 @@
       "maxInputTokens": 200000
     },
     "deepseek-v3.2": {
-      "input": 0.28,
-      "output": 0.4,
-      "cachedInput": 0.028,
-      "maxInputTokens": 163840
+      "input": 0.57,
+      "output": 1.71,
+      "cachedInput": 0.114,
+      "maxInputTokens": 96000
     },
     "deepseek-v3.2-speciale": {
       "input": 0.58,
@@ -2382,6 +2382,24 @@
     "gemini-4-live": {
       "input": 0.75,
       "output": 4.5,
+      "maxInputTokens": 131072
+    },
+    "deepseek-v4-pro-202606": {
+      "input": 1.32,
+      "output": 3.96,
+      "cachedInput": 0.044,
+      "maxInputTokens": 1000000
+    },
+    "deepseek-v4-flash-202605": {
+      "input": 0.3,
+      "output": 1.2,
+      "cachedInput": 0.006,
+      "maxInputTokens": 1000000
+    },
+    "gemini-nano-banana-3": {
+      "input": 1.5,
+      "output": 7.5,
+      "cachedInput": 0.15,
       "maxInputTokens": 131072
     }
   }
