@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": {
     "gpt-4o": {
@@ -2401,6 +2401,16 @@
       "output": 7.5,
       "cachedInput": 0.15,
       "maxInputTokens": 131072
+    },
+    "gemini-transcribe-1": {
+      "input": 1.25,
+      "output": 7.5,
+      "maxInputTokens": 1048576
+    },
+    "gemini-transcribe-live-1": {
+      "input": 2.5,
+      "output": 15,
+      "maxInputTokens": 32768
     }
   }
 }
