@@ -2458,9 +2458,21 @@
       "maxInputTokens": 922000
     },
     "deepseek-ai/deepseek-v4.1-flash-1214": {
-      "input": 0.3,
-      "output": 1.2,
-      "cachedInput": 0.007,
+      "input": 0.24,
+      "output": 0.96,
+      "cachedInput": 0.0048,
+      "maxInputTokens": 1048576
+    },
+    "deepseek-ai/deepseek-v4.1-flash-1214-fast": {
+      "input": 0.6,
+      "output": 2.4,
+      "cachedInput": 0.014,
+      "maxInputTokens": 1048576
+    },
+    "deepseek-ai/deepseek-v4.1-flash-1214-spot": {
+      "input": 0.06,
+      "output": 0.24,
+      "cachedInput": 0.0012,
       "maxInputTokens": 1048576
     }
   }
