@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": {
     "gpt-4o": {
@@ -40,9 +40,10 @@
       "maxInputTokens": 1000000
     },
     "claude-sonnet-4-6": {
-      "input": 4.05,
-      "output": 20.25,
-      "cachedInput": 0.405,
+      "input": 3,
+      "output": 15,
+      "cachedInput": 0.3,
+      "cacheCreationInput": 3.75,
       "maxInputTokens": 1000000
     },
     "claude-haiku-4-5": {
@@ -83,9 +84,10 @@
       "maxInputTokens": 200000
     },
     "claude-opus-4-7": {
-      "input": 6.75,
-      "output": 33.75,
-      "cachedInput": 0.675,
+      "input": 5,
+      "output": 25,
+      "cachedInput": 0.5,
+      "cacheCreationInput": 6.25,
       "maxInputTokens": 1000000
     },
     "claude-opus-4-1": {
@@ -1415,8 +1417,10 @@
       "maxInputTokens": 200000
     },
     "claude-fable-5": {
-      "input": 13.5,
-      "output": 67.5,
+      "input": 10,
+      "output": 50,
+      "cachedInput": 1,
+      "cacheCreationInput": 12.5,
       "maxInputTokens": 1000000
     },
     "claude-fable-5@default": {
@@ -1481,9 +1485,10 @@
       "maxInputTokens": 131072
     },
     "claude-sonnet-5": {
-      "input": 2.7,
-      "output": 13.5,
-      "cachedInput": 0.27,
+      "input": 2,
+      "output": 10,
+      "cachedInput": 0.2,
+      "cacheCreationInput": 2.5,
       "maxInputTokens": 1000000
     },
     "claude-sonnet-5@default": {
@@ -1548,9 +1553,10 @@
       "maxInputTokens": 1048576
     },
     "claude-opus-5": {
-      "input": 6.75,
-      "output": 33.75,
-      "cachedInput": 0.675,
+      "input": 5,
+      "output": 25,
+      "cachedInput": 0.5,
+      "cacheCreationInput": 6.25,
       "maxInputTokens": 1000000
     },
     "claude-opus-5@default": {
@@ -2464,9 +2470,9 @@
       "maxInputTokens": 1048576
     },
     "deepseek-ai/deepseek-v4.1-flash-1214-fast": {
-      "input": 0.6,
-      "output": 2.4,
-      "cachedInput": 0.014,
+      "input": 0.5,
+      "output": 2,
+      "cachedInput": 0.01,
       "maxInputTokens": 1048576
     },
     "deepseek-ai/deepseek-v4.1-flash-1214-spot": {
@@ -2474,6 +2480,17 @@
       "output": 0.24,
       "cachedInput": 0.0012,
       "maxInputTokens": 1048576
+    },
+    "gemini-live-1": {
+      "input": 0.75,
+      "output": 4.5,
+      "cachedInput": 0.0375,
+      "maxInputTokens": 131072
+    },
+    "gemini-live-duplex-1": {
+      "input": 1.5,
+      "output": 7.5,
+      "cachedInput": 0.075
     }
   }
 }
