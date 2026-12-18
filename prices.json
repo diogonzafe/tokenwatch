@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": {
     "gpt-4o": {
@@ -2470,9 +2470,9 @@
       "maxInputTokens": 1048576
     },
     "deepseek-ai/deepseek-v4.1-flash-1214-fast": {
-      "input": 0.5,
-      "output": 2,
-      "cachedInput": 0.01,
+      "input": 0.48,
+      "output": 1.92,
+      "cachedInput": 0.0096,
       "maxInputTokens": 1048576
     },
     "deepseek-ai/deepseek-v4.1-flash-1214-spot": {
