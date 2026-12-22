@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": {
     "gpt-4o": {
@@ -2094,7 +2094,7 @@
       "input": 0.6,
       "output": 2.4,
       "cachedInput": 0.012,
-      "maxInputTokens": 1000000
+      "maxInputTokens": 1048576
     },
     "claude-sonnet-4.6": {
       "input": 3,
@@ -2503,6 +2503,62 @@
       "output": 7.5,
       "cachedInput": 0.075,
       "maxInputTokens": 1048576
+    },
+    "claude-opus-5-6": {
+      "input": 4,
+      "output": 20,
+      "cachedInput": 0.2,
+      "cacheCreationInput": 5,
+      "maxInputTokens": 1000000
+    },
+    "claude-opus-5-6@default": {
+      "input": 4,
+      "output": 20,
+      "cachedInput": 0.2,
+      "cacheCreationInput": 5,
+      "maxInputTokens": 1000000
+    },
+    "claude-sonnet-5-6": {
+      "input": 2,
+      "output": 10,
+      "cachedInput": 0.1,
+      "cacheCreationInput": 2.5,
+      "maxInputTokens": 1000000
+    },
+    "claude-sonnet-5-6@default": {
+      "input": 2,
+      "output": 10,
+      "cachedInput": 0.1,
+      "cacheCreationInput": 2.5,
+      "maxInputTokens": 1000000
+    },
+    "gpt-6.3-astra-law": {
+      "input": 8,
+      "output": 40,
+      "cachedInput": 0.4,
+      "cacheCreationInput": 10,
+      "maxInputTokens": 922000
+    },
+    "gpt-6.2-cyber": {
+      "input": 40,
+      "output": 200,
+      "cachedInput": 2,
+      "cacheCreationInput": 50,
+      "maxInputTokens": 922000
+    },
+    "claude-opus-5.6": {
+      "input": 4,
+      "output": 20,
+      "cachedInput": 0.2,
+      "cacheCreationInput": 5,
+      "maxInputTokens": 1000000
+    },
+    "claude-sonnet-5.6": {
+      "input": 2,
+      "output": 10,
+      "cachedInput": 0.1,
+      "cacheCreationInput": 2.5,
+      "maxInputTokens": 936000
     }
   }
 }
