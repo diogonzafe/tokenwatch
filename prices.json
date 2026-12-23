@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": {
     "gpt-4o": {
@@ -2086,9 +2086,9 @@
     },
     "deepseek-ai/deepseek-v4.1-flash-1017": {
       "input": 0.3,
-      "output": 1.2,
+      "output": 0.6,
       "cachedInput": 0.006,
-      "maxInputTokens": 1049000
+      "maxInputTokens": 1048576
     },
     "deepseek-ai/deepseek-v4.1-flash-1017-fast": {
       "input": 0.6,
@@ -2437,9 +2437,9 @@
       "maxInputTokens": 922000
     },
     "deepseek-v4-1-flash-1214": {
-      "input": 0.1125,
-      "output": 0.45,
-      "cachedInput": 0.00225,
+      "input": 0.3,
+      "output": 1.2,
+      "cachedInput": 0.007,
       "maxInputTokens": 1048576
     },
     "gpt-6-luna-healthcare": {
@@ -2467,7 +2467,7 @@
       "input": 0.15,
       "output": 0.6,
       "cachedInput": 0.003,
-      "maxInputTokens": 1049000
+      "maxInputTokens": 1048576
     },
     "deepseek-ai/deepseek-v4.1-flash-1214-fast": {
       "input": 0.48,
