@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": {
     "gpt-4o": {
@@ -2600,6 +2600,12 @@
       "output": 14,
       "cachedInput": 0.175,
       "maxInputTokens": 128000
+    },
+    "deepseek-v4.1-flash-1214": {
+      "input": 0.3,
+      "output": 1.2,
+      "cachedInput": 0.006,
+      "maxInputTokens": 1000000
     }
   }
 }
