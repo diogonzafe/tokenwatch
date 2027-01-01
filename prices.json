@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   "models": {
     "gpt-4o": {
@@ -883,9 +883,9 @@
       "maxInputTokens": 128000
     },
     "gemini-flash-latest": {
-      "input": 0.75,
-      "output": 3.75,
-      "cachedInput": 0.075,
+      "input": 1.5,
+      "output": 7.5,
+      "cachedInput": 0.15,
       "maxInputTokens": 1048576
     },
     "gemini-flash-lite-latest": {
@@ -1573,9 +1573,9 @@
       "maxInputTokens": 1000000
     },
     "gemini-robotics-er-2-preview": {
-      "input": 1,
-      "output": 5,
-      "cachedInput": 0.1,
+      "input": 2,
+      "output": 10,
+      "cachedInput": 0.2,
       "maxInputTokens": 131072
     },
     "gemini-robotics-er-1.6-preview": {
@@ -1598,8 +1598,8 @@
       "maxInputTokens": 1000000
     },
     "gemini-robotics-er-2-streaming-preview": {
-      "input": 1,
-      "output": 5,
+      "input": 2,
+      "output": 10,
       "maxInputTokens": 131072
     },
     "deepseek-v4-flash-0731": {
@@ -1829,10 +1829,10 @@
       "maxInputTokens": 922000
     },
     "gpt-5.6-sol-2026-07-09": {
-      "input": 4,
-      "output": 20,
-      "cachedInput": 0.4,
-      "cacheCreationInput": 5,
+      "input": 5,
+      "output": 30,
+      "cachedInput": 0.5,
+      "cacheCreationInput": 6.25,
       "maxInputTokens": 922000
     },
     "gpt-5.6-terra-2026-07-09": {
@@ -2487,8 +2487,8 @@
       "maxInputTokens": 1048576
     },
     "deepseek-ai/deepseek-v4.1-flash-1214-spot": {
-      "input": 0.075,
-      "output": 0.3,
+      "input": 0.09,
+      "output": 0.36,
       "cachedInput": 0.0015,
       "maxInputTokens": 1048576
     },
